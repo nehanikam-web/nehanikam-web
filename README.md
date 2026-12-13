@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Hi! I'm Neha, a BSc Computer Science graduate and aspiring MERN Stack Developer. I'm passionate about building responsive and user-friendly web applications. I enjoy learning new technologies and developing real-world projects using modern technologies.
 
 
